@@ -1,0 +1,15 @@
+<article class="study">
+  <div>
+    <p class="eyebrow">{{ item.period }}</p>
+    <p class="institution">{{ item.lab }}</p>
+  </div>
+  <div>
+    {% if include.compact %}<h3>{% else %}<h2>{% endif -%}
+    <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+    {%- if include.compact %}</h3>{% else %}</h2>{% endif %}
+    <p>{{ item.description }}</p>
+    {% unless include.compact %}
+      <p class="meta">{{ item.role }} · {{ item.credit }}: {{ item.mentor }}</p>
+    {% endunless %}
+  </div>
+</article>
