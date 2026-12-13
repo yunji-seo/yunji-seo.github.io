@@ -20,6 +20,6 @@ gallery:
     caption: Alternative routes
 ---
 
-Journeys to campus concentrate at different stops in the morning and afternoon. Using origin–destination matrices for the Sinchon university district, we designed a morning service and an all-day alternative and compared both with the existing network.
+Journeys to campus concentrate at different stops in the morning and afternoon. The study used origin–destination matrices for the Sinchon university district to design a morning shuttle and an all-day route. It compared both with the existing service using vehicle-kilometers traveled and benefit–cost ratios.
 
 [Presentation (PDF)]({{ '/assets/pdf/proj/5-1.pdf' | relative_url }})

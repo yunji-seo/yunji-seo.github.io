@@ -9,7 +9,7 @@ order: 12
 img: /assets/folio/8-1.webp
 gallery:
   - file: 8-2.jpeg
-    caption: Plaza before and after redesign
+    caption: Existing plaza and proposed seating and planting along the main paths
   - file: 8-3.jpeg
     caption: Site observations
   - file: 8-4.jpeg
@@ -17,7 +17,7 @@ gallery:
   - file: 8-5.jpeg
     caption: Observation log
   - file: 8-6.jpeg
-    caption: Pedestrian paths
+    caption: Walking routes observed on the two dates shown
   - file: 8-7.jpeg
     caption: Plaza layout
   - file: 8-8.jpeg

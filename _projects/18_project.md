@@ -13,9 +13,9 @@ gallery:
   - file: 18-4-1.jpeg
     caption: Shared courtyard
   - file: 18-4-2.jpeg
-    caption: Accessible bathroom
+    caption: Example of a shower with a fold-down seat and grab bars
 ---
 
 The Kelsey Civic Center brings accessible apartments and shared gathering spaces into the same development. This case study examined the role of disability advocates in planning, how interior layouts support independent living and where neighbors can meet in shared courtyards.
 
-[Panel (PDF)]({{ '/assets/pdf/proj/18-1.pdf' | relative_url }})
+[Case study (PDF, 6 pages)]({{ '/assets/pdf/proj/18-1.pdf' | relative_url }})

@@ -9,6 +9,6 @@ order: 16
 img: /assets/folio/4-1.webp
 ---
 
-Our team reconstructed the dispute from 2003 to 2023, tracing decisions by the housing association and construction firms. We examined how changes to the contract and disagreements over costs led to a halt in construction and how the parties eventually resumed work.
+This report traces decisions by the housing association and construction firms from 2003 to 2023. It examines how contract revisions and cost disputes led to a construction halt and how the parties eventually resumed work.
 
 [Report (PDF)]({{ '/assets/pdf/proj/4-1.pdf' | relative_url }})

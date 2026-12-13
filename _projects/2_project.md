@@ -25,9 +25,9 @@ gallery:
   - file: 2-4-2.jpeg
     caption: Reclassified layers
   - file: 2-5-1.png
-    caption: Route suitability map
+    caption: Proposed night bus routes and extensions overlaid on existing stop coverage and route suitability
   - file: 2-5-2.png
-    caption: Proposed night routes
+    caption: The same proposals over the street network and existing night bus coverage
 ---
 
 Where do people take taxis late at night when bus service is scarce? This QGIS analysis compared taxi origins and destinations with night bus coverage, population density and traffic patterns. Combining these layers helped identify corridors for proposed service. Taxi trips provide a useful indication of demand, although they omit people who cannot afford a taxi.
