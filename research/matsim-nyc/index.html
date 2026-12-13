@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<title>Travel behavior in MATSim-NYC | Yunji Seo</title>
+<meta name="description" content="I’m examining whether the model captures how people reach transit and choose among travel modes across New York City.">
+
+<link rel="canonical" href="https://yunji-seo.github.io/research/matsim-nyc/">
+<meta property="og:title" content="Travel behavior in MATSim-NYC | Yunji Seo">
+<meta property="og:description" content="I’m examining whether the model captures how people reach transit and choose among travel modes across New York City.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yunji-seo.github.io/research/matsim-nyc/">
+<meta property="og:site_name" content="Yunji Seo">
+<meta property="og:image" content="https://yunji-seo.github.io/assets/folio/portrait.webp">
+<meta property="og:image:alt" content="Yunji Seo">
+<link rel="icon" href="/assets/folio/ys.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/folio/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/main.css">
+
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+  <div class="container bar">
+    <a class="brand" href="/">Yunji Seo</a>
+    <nav aria-label="Main">
+      
+      
+        
+        
+        <a
+          href="/"
+          
+        >About</a>
+      
+        
+        
+        <a
+          href="/research/"
+          
+            aria-current="location"
+          
+        >Research</a>
+      
+        
+        
+        <a
+          href="/projects/"
+          
+        >Projects</a>
+      
+        
+        
+        <a
+          href="/assets/pdf/CV_Yunji%20Seo.pdf"
+          
+            aria-label="CV (PDF)"
+          
+        >CV</a>
+      
+      <a
+        class="search-link"
+        href="/search/"
+        aria-label="Search"
+        
+      >
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+        </svg>
+      </a>
+    </nav>
+  </div>
+</header>
+
+    <main id="main" class="container"><article>
+  <div class="reading">
+    <a class="back" href="/research/">← Research</a>
+    <h1>Travel behavior in MATSim-NYC</h1>
+    <p class="meta">MIT Civil and Environmental Engineering · Sep 2026 – present</p>
+    
+      <p class="meta">MEng thesis · Advisor: Prof. Cathy Wu</p>
+    
+    <div class="prose"><p>My thesis asks whether assumptions about daily travel could change which transit improvements to prioritize in New York City after congestion pricing. I’m starting with the baseline of MATSim-NYC, an agent-based travel model.</p>
+
+<h2 id="assessing-the-baseline">Assessing the baseline</h2>
+
+<p>I traced how the baseline assigns activity schedules, represents differences in mode preferences and estimates walking times to and from transit. The model represents 2016 conditions. It assigns daily schedules from the 2010–2011 Regional Household Travel Survey by matching people on home location and occupation.</p>
+
+<p>I also looked at where the model had been checked against observations. In the <a href="https://c2smart.engineering.nyu.edu/wp-content/uploads/69A3551747124-Development-Tech-Transfer-Multi-Agent-Virtual-Testbed-.pdf#page=59">published validation study</a>, eight of the ten subway stations were in Manhattan. The road comparison covered 42 links at 15 locations. A close match in total ridership at these stations could still mask errors elsewhere. Station counts also tell us little about how long passengers walked to get there.</p>
+
+<h2 id="what-i-plan-to-test">What I plan to test</h2>
+
+<p>My plan is to keep the existing synthetic population and vary one part of the model at a time. For example, would matching on car ownership as well as location and occupation bring the number and timing of trips closer to what people report in travel surveys?</p>
+
+<p>I’m designing separate checks for different predictions. Travel survey records held out of calibration can help test mode shares. Historical traffic counts can help test simulated volumes on individual road segments. I want to know whether an improvement in average error also holds across locations and traveler groups.</p>
+
+<p>Evaluating transit reinvestment options is a longer-term application.</p>
+</div>
+  </div>
+  
+</article>
+</main>
+    <footer class="container bar">
+  <span
+    >© 2026
+    Yunji Seo</span>
+  <span>Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a> and <a href="https://jekyllrb.com/">Jekyll</a></span>
+</footer>
+
+  </body>
+</html>

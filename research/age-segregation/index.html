@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<title>Measuring daily mobility in a study of age segregation | Yunji Seo</title>
+<meta name="description" content="Filtering GPS traces can change both the amount of travel we measure and whose movements we observe.">
+
+<link rel="canonical" href="https://yunji-seo.github.io/research/age-segregation/">
+<meta property="og:title" content="Measuring daily mobility in a study of age segregation | Yunji Seo">
+<meta property="og:description" content="Filtering GPS traces can change both the amount of travel we measure and whose movements we observe.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yunji-seo.github.io/research/age-segregation/">
+<meta property="og:site_name" content="Yunji Seo">
+<meta property="og:image" content="https://yunji-seo.github.io/assets/folio/portrait.webp">
+<meta property="og:image:alt" content="Yunji Seo">
+<link rel="icon" href="/assets/folio/ys.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/folio/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/main.css">
+
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+  <div class="container bar">
+    <a class="brand" href="/">Yunji Seo</a>
+    <nav aria-label="Main">
+      
+      
+        
+        
+        <a
+          href="/"
+          
+        >About</a>
+      
+        
+        
+        <a
+          href="/research/"
+          
+            aria-current="location"
+          
+        >Research</a>
+      
+        
+        
+        <a
+          href="/projects/"
+          
+        >Projects</a>
+      
+        
+        
+        <a
+          href="/assets/pdf/CV_Yunji%20Seo.pdf"
+          
+            aria-label="CV (PDF)"
+          
+        >CV</a>
+      
+      <a
+        class="search-link"
+        href="/search/"
+        aria-label="Search"
+        
+      >
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+        </svg>
+      </a>
+    </nav>
+  </div>
+</header>
+
+    <main id="main" class="container"><article>
+  <div class="reading">
+    <a class="back" href="/research/">← Research</a>
+    <h1>Measuring daily mobility in a study of age segregation</h1>
+    <p class="meta">MIT Senseable City Lab Seoul · May – Aug 2026</p>
+    
+      <p class="meta">Visiting student · Advisor: Dr. Ambra Amico</p>
+    
+    <div class="prose"><p>A phone can record a long series of points while its owner stays in one place. Treating each fluctuation as movement can inflate estimates of distance and speed. In a study of age segregation in Seoul, I investigated how data preparation affects the measures used to compare daily mobility.</p>
+
+<h2 id="comparing-the-same-days">Comparing the same days</h2>
+
+<p>I developed a Python workflow to match GPS traces to home locations and check device consistency. For the same people on the same days, I compared raw traces, filtered traces and sequences of stay points. I examined travel distance, speed and radius of gyration, a measure of how widely someone’s locations are dispersed.</p>
+
+<h2 id="who-stays-in-the-sample">Who stays in the sample?</h2>
+
+<p>In a separate check on one day of data, <strong>7,208 of 14,648 users</strong> remained after all filters were applied. The largest drop came from requiring the last recorded location to be near home. Someone whose phone stopped reporting on the way home could fail that check even if they returned.</p>
+
+<p>If the rule excludes some age groups more often than others, it could change the comparison before we measure any differences in mobility. Even among people who remain in the sample, a trajectory alone cannot establish whether someone had social contact.</p>
+</div>
+  </div>
+  
+</article>
+</main>
+    <footer class="container bar">
+  <span
+    >© 2026
+    Yunji Seo</span>
+  <span>Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a> and <a href="https://jekyllrb.com/">Jekyll</a></span>
+</footer>
+
+  </body>
+</html>

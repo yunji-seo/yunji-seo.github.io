@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<title>Bus transfers at Ashmont | Yunji Seo</title>
+<meta name="description" content="A revised Route 215 timetable lowered the average modeled wait at Ashmont, yet waits increased for 99 of 205 transfer opportunities.">
+
+<link rel="canonical" href="https://yunji-seo.github.io/projects/ashmont/">
+<meta property="og:title" content="Bus transfers at Ashmont | Yunji Seo">
+<meta property="og:description" content="A revised Route 215 timetable lowered the average modeled wait at Ashmont, yet waits increased for 99 of 205 transfer opportunities.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yunji-seo.github.io/projects/ashmont/">
+<meta property="og:site_name" content="Yunji Seo">
+<meta property="og:image" content="https://yunji-seo.github.io/assets/folio/portrait.webp">
+<meta property="og:image:alt" content="Yunji Seo">
+<link rel="icon" href="/assets/folio/ys.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/folio/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/main.css">
+
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+  <div class="container bar">
+    <a class="brand" href="/">Yunji Seo</a>
+    <nav aria-label="Main">
+      
+      
+        
+        
+        <a
+          href="/"
+          
+        >About</a>
+      
+        
+        
+        <a
+          href="/research/"
+          
+        >Research</a>
+      
+        
+        
+        <a
+          href="/projects/"
+          
+            aria-current="location"
+          
+        >Projects</a>
+      
+        
+        
+        <a
+          href="/assets/pdf/CV_Yunji%20Seo.pdf"
+          
+            aria-label="CV (PDF)"
+          
+        >CV</a>
+      
+      <a
+        class="search-link"
+        href="/search/"
+        aria-label="Search"
+        
+      >
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+        </svg>
+      </a>
+    </nav>
+  </div>
+</header>
+
+    <main id="main" class="container"><article>
+  <div class="reading">
+    <a class="back" href="/projects/">← Projects</a>
+    <h1>Bus transfers at Ashmont</h1>
+    <p class="meta">MIT · 1.C57 Optimization Methods · Fall 2026</p>
+    
+    <div class="prose"><p>Alex Lim, Luran Wang and I studied whether shifting six Route 215 departures at Ashmont by up to five minutes could shorten waits for riders transferring from Routes 22 and 23 without adding service.</p>
+
+<p><a href="https://www.youtube.com/watch?v=oJEc_wThYi8">Watch the final project presentation on YouTube</a></p>
+
+<h2 id="designing-for-delays">Designing for delays</h2>
+
+<p>I prepared a comparison of scheduled arrivals, route-wide delays and historical arrival patterns. In the historical scenarios, we kept each day’s pattern of early and late arrivals across 41 incoming trips. The robust model chose a single timetable to minimize the highest average wait across the scenarios.</p>
+
+<p>Our team solved deterministic and robust mixed-integer linear programs in Julia using JuMP and HiGHS. We verified optimality by enumerating all 71,673 timetables that met turnaround and headway constraints.</p>
+
+<h2 id="which-connections-got-worse">Which connections got worse?</h2>
+
+<p>On five held-out weekdays, the timetable based on historical arrivals lowered the mean modeled wait from <strong>15.65 to 14.90 minutes</strong>. The timetable optimized for on-time arrivals raised it to <strong>16.32 minutes</strong>.</p>
+
+<p>Under the timetable based on historical arrivals, waits increased for 99 of 205 transfer opportunities. In eight cases, missing a connection added 28 or 32 minutes.</p>
+
+<figure class="waits">
+  <figcaption>Change in modeled wait across 205 transfer opportunities over five weekdays, comparing the timetable optimized for historical arrivals with the published schedule.</figcaption>
+  <div aria-hidden="true"><span></span><span></span><span></span></div>
+  <ul>
+    <li><strong>93</strong> shorter</li>
+    <li><strong>13</strong> unchanged</li>
+    <li><strong>99</strong> longer</li>
+  </ul>
+</figure>
+
+<p>The comparison counted each incoming trip equally and allowed three minutes to walk and board. One arrival time was imputed. Actual passenger counts could change the ranking of the timetables.</p>
+
+<p><a href="https://github.com/limyushengalexander/Improving-Ashmont-Bus-Schedule">Team repository and results</a></p>
+</div>
+  </div>
+  
+</article>
+</main>
+    <footer class="container bar">
+  <span
+    >© 2026
+    Yunji Seo</span>
+  <span>Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a> and <a href="https://jekyllrb.com/">Jekyll</a></span>
+</footer>
+
+  </body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<title>Residential location and walking for transportation | Yunji Seo</title>
+<meta name="description" content="Can a national survey tell us whether living in a central county makes people more likely to walk for transportation?">
+
+<link rel="canonical" href="https://yunji-seo.github.io/projects/walking/">
+<meta property="og:title" content="Residential location and walking for transportation | Yunji Seo">
+<meta property="og:description" content="Can a national survey tell us whether living in a central county makes people more likely to walk for transportation?">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yunji-seo.github.io/projects/walking/">
+<meta property="og:site_name" content="Yunji Seo">
+<meta property="og:image" content="https://yunji-seo.github.io/assets/folio/portrait.webp">
+<meta property="og:image:alt" content="Yunji Seo">
+<link rel="icon" href="/assets/folio/ys.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/folio/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/main.css">
+
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+  <div class="container bar">
+    <a class="brand" href="/">Yunji Seo</a>
+    <nav aria-label="Main">
+      
+      
+        
+        
+        <a
+          href="/"
+          
+        >About</a>
+      
+        
+        
+        <a
+          href="/research/"
+          
+        >Research</a>
+      
+        
+        
+        <a
+          href="/projects/"
+          
+            aria-current="location"
+          
+        >Projects</a>
+      
+        
+        
+        <a
+          href="/assets/pdf/CV_Yunji%20Seo.pdf"
+          
+            aria-label="CV (PDF)"
+          
+        >CV</a>
+      
+      <a
+        class="search-link"
+        href="/search/"
+        aria-label="Search"
+        
+      >
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+        </svg>
+      </a>
+    </nav>
+  </div>
+</header>
+
+    <main id="main" class="container"><article>
+  <div class="reading">
+    <a class="back" href="/projects/">← Projects</a>
+    <h1>Residential location and walking for transportation</h1>
+    <p class="meta">MIT · 1.010B Causal Inference for Data Analysis · Fall 2026</p>
+    
+    <div class="prose"><p>People who like to walk may choose neighborhoods where walking is convenient. That makes it difficult to separate the influence of place from the preferences of the people who live there.</p>
+
+<h2 id="what-the-survey-can-tell-us">What the survey can tell us</h2>
+
+<p>I analyzed responses from 14,017 adults in large central and fringe metropolitan counties in the 2022 National Health Interview Survey. The outcome was any walking for transportation in the previous seven days, including walks to and from transit.</p>
+
+<p>Before adjustment, the survey-weighted share who reported walking was 23.56% in central counties and 14.30% in fringe counties, a difference of <strong>9.26 percentage points</strong>.</p>
+
+<p>In my original causal diagram, unobserved walking preferences could affect both county choice and walking. The available covariates could not identify the causal effect under that graph.</p>
+
+<h2 id="what-changes-under-an-additional-assumption">What changes under an additional assumption?</h2>
+
+<p>Under an additional assumption that prior walking preferences did not influence county choice, I standardized predictions from a survey-weighted logistic regression adjusting for age, sex and education. The estimated probability was <strong>8.78 percentage points higher</strong> in central counties (95% CI, 6.84 to 10.72).</p>
+
+<p>Among the 13,700 adults with complete data on the additional measures, the estimate changed from 8.63 to 8.57 percentage points when I added leisure walking, body mass index and difficulty walking or climbing stairs. Some of those variables could themselves be affected by residence. The similar estimates leave the self-selection question open.</p>
+</div>
+  </div>
+  
+</article>
+</main>
+    <footer class="container bar">
+  <span
+    >© 2026
+    Yunji Seo</span>
+  <span>Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a> and <a href="https://jekyllrb.com/">Jekyll</a></span>
+</footer>
+
+  </body>
+</html>

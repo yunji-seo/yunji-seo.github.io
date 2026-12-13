@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<title>BikeBalance | Yunji Seo</title>
+<meta name="description" content="I built a Streamlit tool to compare bike transfers at 18 Bluebikes stations near MIT using live inventories and forecasts for the next hour.">
+
+<link rel="canonical" href="https://yunji-seo.github.io/projects/bikebalance/">
+<meta property="og:title" content="BikeBalance | Yunji Seo">
+<meta property="og:description" content="I built a Streamlit tool to compare bike transfers at 18 Bluebikes stations near MIT using live inventories and forecasts for the next hour.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yunji-seo.github.io/projects/bikebalance/">
+<meta property="og:site_name" content="Yunji Seo">
+<meta property="og:image" content="https://yunji-seo.github.io/assets/folio/portrait.webp">
+<meta property="og:image:alt" content="Yunji Seo">
+<link rel="icon" href="/assets/folio/ys.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/folio/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/main.css">
+
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+  <div class="container bar">
+    <a class="brand" href="/">Yunji Seo</a>
+    <nav aria-label="Main">
+      
+      
+        
+        
+        <a
+          href="/"
+          
+        >About</a>
+      
+        
+        
+        <a
+          href="/research/"
+          
+        >Research</a>
+      
+        
+        
+        <a
+          href="/projects/"
+          
+            aria-current="location"
+          
+        >Projects</a>
+      
+        
+        
+        <a
+          href="/assets/pdf/CV_Yunji%20Seo.pdf"
+          
+            aria-label="CV (PDF)"
+          
+        >CV</a>
+      
+      <a
+        class="search-link"
+        href="/search/"
+        aria-label="Search"
+        
+      >
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+        </svg>
+      </a>
+    </nav>
+  </div>
+</header>
+
+    <main id="main" class="container"><article>
+  <div class="reading">
+    <a class="back" href="/projects/">← Projects</a>
+    <h1>BikeBalance</h1>
+    <p class="meta">MIT · 1.125 Architecting and Engineering Software Systems · Fall 2026</p>
+    
+    <div class="prose"><p>A station with half its docks filled can still run out of bikes during the morning commute. I proposed BikeBalance, selected 18 Bluebikes stations near MIT and built a Streamlit prototype to compare rebalancing plans.</p>
+
+<p><a href="https://www.youtube.com/watch?v=giENrZGD8PY">Watch the BikeBalance demo on YouTube</a></p>
+
+<h2 id="from-inventories-to-trips">From inventories to trips</h2>
+
+<p>The tool reads live station inventories and estimates hourly demand from past trips at the same time of day, distinguishing weekdays from weekends. I compared three rebalancing strategies against a baseline of leaving bikes in place. A greedy rule and a mixed-integer linear program (MILP) aim to balance station inventories. A local search uses expected pickups and returns to decide which transfers to make.</p>
+
+<p>The simulator links each pickup to its return. If no bike is available at the origin, the corresponding bike never reaches its destination.</p>
+
+<figure class="dashboard">
+  <a href="/assets/folio/bikebalance.jpg">
+    <img src="/assets/folio/bikebalance.jpg" width="1280" height="900" alt="BikeBalance dashboard mapping proposed bike transfers between stations with surpluses and deficits" />
+  </a>
+  <figcaption>In this live-planning example from November 27, 2026, the arrows show proposed transfers of 12 bikes totaling 5.04 bike-km.</figcaption>
+</figure>
+
+<h2 id="what-changed-in-simulation">What changed in simulation?</h2>
+
+<p>I used August trip histories to plan for demand. At each relocation limit, I compared the strategies over 84 one-hour periods in October, holding the starting inventories fixed across all periods.</p>
+
+<p>With a limit of 12 bikes, demand-aware search averaged <strong>4.82 fewer unmet requests per hour</strong> than the inventory MILP. With a limit of 20, the difference was <strong>7.00</strong>. Demand-aware search did worse in two of the 84 periods at the lower limit and three at the higher one.</p>
+
+<p>The search allowed transfers between more pairs of stations and moved bikes farther in total, on average. The comparison captures differences in both the objective and the moves each strategy could make.</p>
+
+<p>A separate replay using observed starting conditions yielded only four eligible dates for a four-station subset. Demand-aware search and the inventory MILP tied on all four. The fixed-inventory results therefore give us limited evidence about what riders would experience in practice.</p>
+
+<p>OpenAI Codex assisted with implementation, testing, verification and documentation.</p>
+
+<p><a href="https://github.com/yunji-seo/BikeBalance">Source code and dashboard guide</a> · <a href="https://github.com/yunji-seo/BikeBalance/blob/main/analysis/final.md">Experiment results</a></p>
+</div>
+  </div>
+  
+</article>
+</main>
+    <footer class="container bar">
+  <span
+    >© 2026
+    Yunji Seo</span>
+  <span>Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a> and <a href="https://jekyllrb.com/">Jekyll</a></span>
+</footer>
+
+  </body>
+</html>
